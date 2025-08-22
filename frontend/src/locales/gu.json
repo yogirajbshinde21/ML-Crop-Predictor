@@ -73,5 +73,63 @@
     "noRecommendations": "કોઈ પાક ભલામણ પ્રાપ્ત થઈ નથી",
     "fetchFailed": "ભલામણો મેળવવામાં નિષ્ફળ. કૃપા કરીને ફરી પ્રયાસ કરો.",
     "dropdownFailed": "ડ્રોપડાઉન ડેટા લોડ કરવામાં નિષ્ફળ"
+  },
+  "comparison": {
+    "title": "🔬 પાક પરિસ્થિતિ સિમ્યુલેટર",
+    "subtitle": "જાણકારીપૂર્વક નિર્ણય લેવા માટે વિવિધ પાકોની સરખામણી કરો. તમારી પરિસ્થિતિઓ અને પાકો પસંદ કરો.",
+    "form": {
+      "region": "વિસ્તાર",
+      "soilType": "માટીનો પ્રકાર",
+      "selectRegion": "વિસ્તાર પસંદ કરો",
+      "selectSoilType": "માટીનો પ્રકાર પસંદ કરો",
+      "selectCrops": "સરખામણી માટે પાકો પસંદ કરો (૨-૩ પાકો)",
+      "selectedInfo": "પસંદ કરેલ: {count}/૩ પાકો",
+      "compareButton": "🔬 પાકોની સરખામણી કરો",
+      "analyzing": "🔄 વિશ્લેષણ કરી રહ્યાં છીએ...",
+      "selectRequirements": "કૃપા કરીને વિસ્તાર, માટીનો પ્રકાર અને ઓછામાં ઓછા ૨ પાકો પસંદ કરો"
+    },
+    "results": {
+      "bestChoice": "🏆 સૂચવેલ પસંદગી",
+      "overallScore": "કુલ સ્કોર: {score}/૧૦૦",
+      "insights": "📊 મુખ્ય અંતર્દૃષ્ટિ",
+      "performanceAnalysis": "📈 પ્રદર્શન વિશ્લેષણ",
+      "detailedAnalysis": "🔍 વિગતવાર વિશ્લેષણ",
+      "confidence": "{confidence}% વિશ્વાસ"
+    },
+    "metrics": {
+      "resourceEfficiency": "સંસાધન કાર્યક્ષમતા",
+      "economicViability": "આર્થિક સંભાવના",
+      "sustainability": "ટકાઉપણું",
+      "overallRisk": "કુલ જોખમ",
+      "riskManagement": "જોખમ વ્યવસ્થાપન"
+    },
+    "sections": {
+      "nutrients": "🧪 પોષક તત્વોની જરૂરિયાતો (કિગ્રા/હેક્ટર)",
+      "waterRequirements": "💧 પાણીની જરૂરિયાતો",
+      "riskAnalysis": "⚠️ જોખમ વિશ્લેષણ",
+      "fertilizer": "🌱 સૂચવેલ ખાતર"
+    },
+    "nutrients": {
+      "nitrogen": "નાઇટ્રોજન",
+      "phosphorus": "ફોસ્ફરસ",
+      "potassium": "પોટેશિયમ",
+      "total": "કુલ"
+    },
+    "water": {
+      "ph": "પીએચ",
+      "temperature": "તાપમાન",
+      "turbidity": "ગંદકી"
+    },
+    "risks": {
+      "waterStress": "પાણીનો તણાવ",
+      "nutrientImbalance": "પોષક તત્વોનું અસંતુલન",
+      "climateRisk": "આબોહવા જોખમ"
+    },
+    "performance": {
+      "resourceEfficiency": "સંસાધન કાર્યક્ષમતા",
+      "economicViability": "આર્થિક સંભાવના",
+      "sustainability": "ટકાઉપણું",
+      "riskManagement": "જોખમ વ્યવસ્થાપન"
+    }
   }
 }

@@ -73,5 +73,63 @@
     "noRecommendations": "কোনো শস্য পৰামৰ্শ পোৱা নগ'ল",
     "fetchFailed": "পৰামৰ্শ লাভ কৰিবলৈ বিফল। অনুগ্ৰহ কৰি পুনৰ চেষ্টা কৰক।",
     "dropdownFailed": "ড্ৰপডাউন ডেটা লোড কৰিবলৈ বিফল"
+  },
+  "comparison": {
+    "title": "🔬 শস্য পৰিস্থিতি চিমুলেটৰ",
+    "subtitle": "জ্ঞাতসাৰে সিদ্ধান্ত লোৱাৰ বাবে বিভিন্ন শস্যৰ তুলনা কৰক। আপোনাৰ পৰিস্থিতি আৰু শস্য নিৰ্বাচন কৰক।",
+    "form": {
+      "region": "অঞ্চল",
+      "soilType": "মাটিৰ ধৰণ",
+      "selectRegion": "অঞ্চল নিৰ্বাচন কৰক",
+      "selectSoilType": "মাটিৰ ধৰণ নিৰ্বাচন কৰক",
+      "selectCrops": "তুলনাৰ বাবে শস্য নিৰ্বাচন কৰক (২-৩টা শস্য)",
+      "selectedInfo": "নিৰ্বাচিত: {count}/৩টা শস্য",
+      "compareButton": "🔬 শস্য তুলনা কৰক",
+      "analyzing": "🔄 বিশ্লেষণ কৰি আছো...",
+      "selectRequirements": "অনুগ্ৰহ কৰি অঞ্চল, মাটিৰ ধৰণ আৰু কমেও ২টা শস্য নিৰ্বাচন কৰক"
+    },
+    "results": {
+      "bestChoice": "🏆 পৰামৰ্শিত পছন্দ",
+      "overallScore": "মুঠ স্কোৰ: {score}/১০০",
+      "insights": "📊 মুখ্য অন্তৰ্দৃষ্টি",
+      "performanceAnalysis": "📈 কাৰ্যক্ষমতা বিশ্লেষণ",
+      "detailedAnalysis": "🔍 বিস্তৃত বিশ্লেষণ",
+      "confidence": "{confidence}% আস্থা"
+    },
+    "metrics": {
+      "resourceEfficiency": "সম্পদ দক্ষতা",
+      "economicViability": "অৰ্থনৈতিক সম্ভাৱনা",
+      "sustainability": "স্থায়িত্ব",
+      "overallRisk": "মুঠ ঝুঁকি",
+      "riskManagement": "ঝুঁকি ব্যৱস্থাপনা"
+    },
+    "sections": {
+      "nutrients": "🧪 পুষ্টি উপাদানৰ প্ৰয়োজনীয়তা (কিগ্ৰা/হেক্টৰ)",
+      "waterRequirements": "💧 পানীৰ প্ৰয়োজনীয়তা",
+      "riskAnalysis": "⚠️ ঝুঁকি বিশ্লেষণ",
+      "fertilizer": "🌱 পৰামৰ্শিত সাৰ"
+    },
+    "nutrients": {
+      "nitrogen": "নাইট্ৰজেন",
+      "phosphorus": "ফছফৰাছ",
+      "potassium": "পটাছিয়াম",
+      "total": "মুঠ"
+    },
+    "water": {
+      "ph": "পিএইচ",
+      "temperature": "তাপমাত্ৰা",
+      "turbidity": "ঘোলাত্ব"
+    },
+    "risks": {
+      "waterStress": "পানীৰ চাপ",
+      "nutrientImbalance": "পুষ্টি উপাদানৰ অসমতা",
+      "climateRisk": "জলবায়ু ঝুঁকি"
+    },
+    "performance": {
+      "resourceEfficiency": "সম্পদ দক্ষতা",
+      "economicViability": "অৰ্থনৈতিক সম্ভাৱনা",
+      "sustainability": "স্থায়িত্ব",
+      "riskManagement": "ঝুঁকি ব্যৱস্থাপনা"
+    }
   }
 }

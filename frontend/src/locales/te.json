@@ -73,5 +73,63 @@
     "noRecommendations": "ఎలాంటి పంట సిఫార్సులు రాలేదు",
     "fetchFailed": "సిఫార్సులు పొందడంలో విఫలమైంది. దయచేసి మళ్లీ ప్రయత్నించండి.",
     "dropdownFailed": "డ్రాప్‌డౌన్ డేటా లోడ్ చేయడంలో విఫలమైంది"
+  },
+  "comparison": {
+    "title": "🔬 పంట పరిస్థితి సిమ్యులేటర్",
+    "subtitle": "సమాచారంతో నిర్ణయాలు తీసుకోవడానికి వివిధ పంటలను పోల్చండి. మీ పరిస్థితులు మరియు పంటలను ఎంచుకోండి.",
+    "form": {
+      "region": "ప్రాంతం",
+      "soilType": "మట్టి రకం",
+      "selectRegion": "ప్రాంతాన్ని ఎంచుకోండి",
+      "selectSoilType": "మట్టి రకాన్ని ఎంచుకోండి",
+      "selectCrops": "పోలిక కోసం పంటలను ఎంచుకోండి (2-3 పంటలు)",
+      "selectedInfo": "ఎంచుకున్నవి: {count}/3 పంటలు",
+      "compareButton": "🔬 పంటలను పోల్చండి",
+      "analyzing": "🔄 విశ్లేషిస్తున్నాము...",
+      "selectRequirements": "దయచేసి ప్రాంతం, మట్టి రకం మరియు కనీసం 2 పంటలను ఎంచుకోండి"
+    },
+    "results": {
+      "bestChoice": "🏆 సిఫార్సు చేయబడిన ఎంపిక",
+      "overallScore": "మొత్తం స్కోర్: {score}/100",
+      "insights": "📊 ముఖ్య అంతర్దృష్టులు",
+      "performanceAnalysis": "📈 పనితీరు విశ్లేషణ",
+      "detailedAnalysis": "🔍 వివరణాత్మక విశ్లేషణ",
+      "confidence": "{confidence}% నమ్మకం"
+    },
+    "metrics": {
+      "resourceEfficiency": "వనరుల సమర్థత",
+      "economicViability": "ఆర్థిక సాధ్యత",
+      "sustainability": "స్థిరత్వం",
+      "overallRisk": "మొత్తం ప్రమాదం",
+      "riskManagement": "ప్రమాద నిర్వహణ"
+    },
+    "sections": {
+      "nutrients": "🧪 పోషకాహార అవసరాలు (కిలోలు/హెక్టారు)",
+      "waterRequirements": "💧 నీటి అవసరాలు",
+      "riskAnalysis": "⚠️ ప్రమాద విశ్లేషణ",
+      "fertilizer": "🌱 సిఫార్సు చేయబడిన ఎరువు"
+    },
+    "nutrients": {
+      "nitrogen": "నైట్రోజన్",
+      "phosphorus": "ఫాస్ఫరస్",
+      "potassium": "పొటాషియం",
+      "total": "మొత్తం"
+    },
+    "water": {
+      "ph": "పిహెచ్",
+      "temperature": "ఉష్ణోగ్రత",
+      "turbidity": "కలుషితం"
+    },
+    "risks": {
+      "waterStress": "నీటి ఒత్తిడి",
+      "nutrientImbalance": "పోషకాహార అసమతుల్యత",
+      "climateRisk": "వాతావరణ ప్రమాదం"
+    },
+    "performance": {
+      "resourceEfficiency": "వనరుల సమర్థత",
+      "economicViability": "ఆర్థిక సాధ్యత",
+      "sustainability": "స్థిరత్వం",
+      "riskManagement": "ప్రమాద నిర్వహణ"
+    }
   }
 }

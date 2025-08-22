@@ -73,5 +73,63 @@
     "noRecommendations": "कोई फसल सिफारिश प्राप्त नहीं हुई",
     "fetchFailed": "सिफारिशें प्राप्त करने में विफल। कृपया पुनः प्रयास करें।",
     "dropdownFailed": "ड्रॉपडाउन डेटा लोड करने में विफल"
+  },
+  "comparison": {
+    "title": "🔬 फसल परिदृश्य सिम्युलेटर",
+    "subtitle": "सूचित निर्णय लेने के लिए विभिन्न फसलों की तुलना करें। अपनी स्थितियों और फसलों का चयन करें।",
+    "form": {
+      "region": "क्षेत्र",
+      "soilType": "मिट्टी का प्रकार",
+      "selectRegion": "क्षेत्र चुनें",
+      "selectSoilType": "मिट्टी का प्रकार चुनें",
+      "selectCrops": "तुलना के लिए फसलें चुनें (2-3 फसलें)",
+      "selectedInfo": "चयनित: {count}/3 फसलें",
+      "compareButton": "🔬 फसलों की तुलना करें",
+      "analyzing": "🔄 विश्लेषण कर रहे हैं...",
+      "selectRequirements": "कृपया क्षेत्र, मिट्टी का प्रकार और कम से कम 2 फसलों का चयन करें"
+    },
+    "results": {
+      "bestChoice": "🏆 सुझाई गई पसंद",
+      "overallScore": "कुल स्कोर:",
+      "insights": "📊 मुख्य अंतर्दृष्टि",
+      "performanceAnalysis": "📈 प्रदर्शन विश्लेषण",
+      "detailedAnalysis": "🔍 विस्तृत विश्लेषण",
+      "confidence": "{confidence}% विश्वास"
+    },
+    "metrics": {
+      "resourceEfficiency": "संसाधन दक्षता",
+      "economicViability": "आर्थिक व्यवहार्यता",
+      "sustainability": "स्थिरता",
+      "overallRisk": "कुल जोखिम",
+      "riskManagement": "जोखिम प्रबंधन"
+    },
+    "sections": {
+      "nutrients": "🧪 पोषक तत्व आवश्यकताएं (किग्रा/हेक्टेयर)",
+      "waterRequirements": "💧 पानी की आवश्यकताएं",
+      "riskAnalysis": "⚠️ जोखिम विश्लेषण",
+      "fertilizer": "🌱 सुझाया गया उर्वरक"
+    },
+    "nutrients": {
+      "nitrogen": "नाइट्रोजन",
+      "phosphorus": "फास्फोरस",
+      "potassium": "पोटैशियम",
+      "total": "कुल"
+    },
+    "water": {
+      "ph": "पीएच",
+      "temperature": "तापमान",
+      "turbidity": "मैलापन"
+    },
+    "risks": {
+      "waterStress": "पानी का तनाव",
+      "nutrientImbalance": "पोषक तत्व असंतुलन",
+      "climateRisk": "जलवायु जोखिम"
+    },
+    "performance": {
+      "resourceEfficiency": "संसाधन दक्षता",
+      "economicViability": "आर्थिक व्यवहार्यता",
+      "sustainability": "स्थिरता",
+      "riskManagement": "जोखिम प्रबंधन"
+    }
   }
 }

@@ -73,5 +73,63 @@
     "noRecommendations": "ಯಾವುದೇ ಬೆಳೆ ಶಿಫಾರಸುಗಳು ಲಭ್ಯವಿಲ್ಲ",
     "fetchFailed": "ಶಿಫಾರಸುಗಳನ್ನು ಪಡೆಯುವಲ್ಲಿ ವಿಫಲ. ದಯವಿಟ್ಟು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",
     "dropdownFailed": "ಡ್ರಾಪ್‌ಡೌನ್ ಡೇಟಾ ಲೋಡ್ ಮಾಡುವಲ್ಲಿ ವಿಫಲ"
+  },
+  "comparison": {
+    "title": "🔬 ಬೆಳೆ ಸ್ಥಿತಿ ಸಿಮ್ಯುಲೇಟರ್",
+    "subtitle": "ತಿಳಿವಳಿಕೆಯುಳ್ಳ ನಿರ್ಧಾರಗಳನ್ನು ತೆಗೆದುಕೊಳ್ಳಲು ವಿವಿಧ ಬೆಳೆಗಳನ್ನು ಹೋಲಿಸಿ. ನಿಮ್ಮ ಪರಿಸ್ಥಿತಿಗಳು ಮತ್ತು ಬೆಳೆಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ.",
+    "form": {
+      "region": "ಪ್ರದೇಶ",
+      "soilType": "ಮಣ್ಣಿನ ಪ್ರಕಾರ",
+      "selectRegion": "ಪ್ರದೇಶವನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+      "selectSoilType": "ಮಣ್ಣಿನ ಪ್ರಕಾರವನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+      "selectCrops": "ಹೋಲಿಕೆಗಾಗಿ ಬೆಳೆಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ (2-3 ಬೆಳೆಗಳು)",
+      "selectedInfo": "ಆಯ್ಕೆಮಾಡಲಾಗಿದೆ: {count}/3 ಬೆಳೆಗಳು",
+      "compareButton": "🔬 ಬೆಳೆಗಳನ್ನು ಹೋಲಿಸಿ",
+      "analyzing": "🔄 ವಿಶ್ಲೇಷಿಸುತ್ತಿದ್ದೇವೆ...",
+      "selectRequirements": "ದಯವಿಟ್ಟು ಪ್ರದೇಶ, ಮಣ್ಣಿನ ಪ್ರಕಾರ ಮತ್ತು ಕನಿಷ್ಠ 2 ಬೆಳೆಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ"
+    },
+    "results": {
+      "bestChoice": "🏆 ಶಿಫಾರಸು ಮಾಡಿದ ಆಯ್ಕೆ",
+      "overallScore": "ಒಟ್ಟು ಅಂಕ: {score}/100",
+      "insights": "📊 ಮುಖ್ಯ ಒಳನೋಟಗಳು",
+      "performanceAnalysis": "📈 ಕಾರ್ಯಕ್ಷಮತೆ ವಿಶ್ಲೇಷಣೆ",
+      "detailedAnalysis": "🔍 ವಿವರವಾದ ವಿಶ್ಲೇಷಣೆ",
+      "confidence": "{confidence}% ವಿಶ್ವಾಸ"
+    },
+    "metrics": {
+      "resourceEfficiency": "ಸಂಪನ್ಮೂಲ ದಕ್ಷತೆ",
+      "economicViability": "ಆರ್ಥಿಕ ಕಾರ್ಯಸಾಧ್ಯತೆ",
+      "sustainability": "ಸುಸ್ಥಿರತೆ",
+      "overallRisk": "ಒಟ್ಟಾರೆ ಅಪಾಯ",
+      "riskManagement": "ಅಪಾಯ ನಿರ್ವಹಣೆ"
+    },
+    "sections": {
+      "nutrients": "🧪 ಪೋಷಕಾಂಶಗಳ ಅವಶ್ಯಕತೆಗಳು (ಕಿಗ್ರಾ/ಹೆಕ್ಟೇರ್)",
+      "waterRequirements": "💧 ನೀರಿನ ಅವಶ್ಯಕತೆಗಳು",
+      "riskAnalysis": "⚠️ ಅಪಾಯ ವಿಶ್ಲೇಷಣೆ",
+      "fertilizer": "🌱 ಶಿಫಾರಸು ಮಾಡಿದ ಗೊಬ್ಬರ"
+    },
+    "nutrients": {
+      "nitrogen": "ಸಾರಜನಕ",
+      "phosphorus": "ರಂಜಕ",
+      "potassium": "ಪೊಟ್ಯಾಸಿಯಮ್",
+      "total": "ಒಟ್ಟು"
+    },
+    "water": {
+      "ph": "ಪಿಎಚ್",
+      "temperature": "ತಾಪಮಾನ",
+      "turbidity": "ಪ್ರಕ್ಷುಬ್ಧತೆ"
+    },
+    "risks": {
+      "waterStress": "ನೀರಿನ ಒತ್ತಡ",
+      "nutrientImbalance": "ಪೋಷಕಾಂಶ ಅಸಮತೋಲನ",
+      "climateRisk": "ಹವಾಮಾನ ಅಪಾಯ"
+    },
+    "performance": {
+      "resourceEfficiency": "ಸಂಪನ್ಮೂಲ ದಕ್ಷತೆ",
+      "economicViability": "ಆರ್ಥಿಕ ಕಾರ್ಯಸಾಧ್ಯತೆ",
+      "sustainability": "ಸುಸ್ಥಿರತೆ",
+      "riskManagement": "ಅಪಾಯ ನಿರ್ವಹಣೆ"
+    }
   }
 }

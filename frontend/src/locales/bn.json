@@ -73,5 +73,41 @@
     "noRecommendations": "কোনো ফসল সুপারিশ পাওয়া যায়নি",
     "fetchFailed": "সুপারিশ পেতে ব্যর্থ। অনুগ্রহ করে আবার চেষ্টা করুন।",
     "dropdownFailed": "ড্রপডাউন ডেটা লোড করতে ব্যর্থ"
+  },
+  "comparison": {
+    "title": "🔬 ফসল পরিস্থিতি সিমুলেটর",
+    "subtitle": "সচেতন সিদ্ধান্ত নিতে বিভিন্ন ফসলের তুলনা করুন। আপনার অবস্থা এবং ফসল নির্বাচন করুন।",
+    "form": {
+      "region": "অঞ্চল",
+      "soilType": "মাটির ধরন",
+      "selectRegion": "অঞ্চল নির্বাচন করুন",
+      "selectSoilType": "মাটির ধরন নির্বাচন করুন",
+      "selectCrops": "তুলনার জন্য ফসল নির্বাচন করুন (২-৩টি ফসল)",
+      "selectedInfo": "নির্বাচিত: {count}/৩টি ফসল",
+      "compareButton": "🔬 ফসল তুলনা করুন",
+      "analyzing": "🔄 বিশ্লেষণ করছি...",
+      "selectRequirements": "অনুগ্রহ করে অঞ্চল, মাটির ধরন এবং কমপক্ষে ২টি ফসল নির্বাচন করুন"
+    },
+    "results": {
+      "bestChoice": "🏆 প্রস্তাবিত পছন্দ",
+      "overallScore": "সামগ্রিক স্কোর:",
+      "insights": "📊 মূল অন্তর্দৃষ্টি",
+      "performanceAnalysis": "📈 কর্মক্ষমতা বিশ্লেষণ",
+      "detailedAnalysis": "🔍 বিস্তারিত বিশ্লেষণ",
+      "confidence": "{confidence}% বিশ্বাস"
+    },
+    "metrics": {
+      "resourceEfficiency": "সম্পদ দক্ষতা",
+      "economicViability": "অর্থনৈতিক কার্যকারিতা",
+      "sustainability": "স্থায়িত্ব",
+      "overallRisk": "সামগ্রিক ঝুঁকি",
+      "riskManagement": "ঝুঁকি ব্যবস্থাপনা"
+    },
+    "sections": {
+      "nutrients": "🧪 পুষ্টি প্রয়োজনীয়তা (কেজি/হেক্টর)",
+      "waterRequirements": "💧 পানির প্রয়োজনীয়তা",
+      "riskAnalysis": "⚠️ ঝুঁকি বিশ্লেষণ",
+      "fertilizer": "🌱 প্রস্তাবিত সার"
+    }
   }
 }

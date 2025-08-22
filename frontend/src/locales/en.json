@@ -73,5 +73,63 @@
     "noRecommendations": "No crop recommendations received",
     "fetchFailed": "Failed to get recommendations. Please try again.",
     "dropdownFailed": "Failed to load dropdown data"
+  },
+  "comparison": {
+    "title": "🔬 Crop Scenario Simulator",
+    "subtitle": "Compare different crops to make informed decisions. Select your conditions and crops to analyze.",
+    "form": {
+      "region": "Region",
+      "soilType": "Soil Type",
+      "selectRegion": "Select Region",
+      "selectSoilType": "Select Soil Type",
+      "selectCrops": "Select Crops to Compare (2-3 crops)",
+      "selectedInfo": "Selected: {count}/3 crops",
+      "compareButton": "🔬 Compare Crops",
+      "analyzing": "🔄 Analyzing...",
+      "selectRequirements": "Please select region, soil type, and at least 2 crops to compare"
+    },
+    "results": {
+      "bestChoice": "🏆 Recommended Choice",
+      "overallScore": "Overall Score:",
+      "insights": "📊 Key Insights",
+      "performanceAnalysis": "📈 Performance Analysis",
+      "detailedAnalysis": "🔍 Detailed Analysis",
+      "confidence": "{confidence}% Confidence"
+    },
+    "metrics": {
+      "resourceEfficiency": "Resource Efficiency",
+      "economicViability": "Economic Viability",
+      "sustainability": "Sustainability",
+      "overallRisk": "Overall Risk",
+      "riskManagement": "Risk Management"
+    },
+    "sections": {
+      "nutrients": "🧪 Nutrient Requirements (kg/ha)",
+      "waterRequirements": "💧 Water Requirements",
+      "riskAnalysis": "⚠️ Risk Analysis",
+      "fertilizer": "🌱 Recommended Fertilizer"
+    },
+    "nutrients": {
+      "nitrogen": "N",
+      "phosphorus": "P₂O₅",
+      "potassium": "K₂O",
+      "total": "Total"
+    },
+    "water": {
+      "ph": "pH",
+      "temperature": "Temperature",
+      "turbidity": "Turbidity"
+    },
+    "risks": {
+      "waterStress": "Water Stress",
+      "nutrientImbalance": "Nutrient Imbalance",
+      "climateRisk": "Climate Risk"
+    },
+    "performance": {
+      "resourceEfficiency": "Resource Efficiency",
+      "economicViability": "Economic Viability", 
+      "sustainability": "Sustainability",
+      "riskManagement": "Risk Management"
+    }
   }
 }

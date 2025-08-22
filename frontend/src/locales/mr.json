@@ -73,5 +73,63 @@
     "noRecommendations": "कोणत्याही पीक शिफारसी मिळाल्या नाहीत",
     "fetchFailed": "शिफारसी मिळवण्यात अयशस्वी. कृपया पुन्हा प्रयत्न करा.",
     "dropdownFailed": "ड्रॉपडाउन डेटा लोड करण्यात अयशस्वी"
+  },
+  "comparison": {
+    "title": "🔬 पीक परिस्थिती सिम्युलेटर",
+    "subtitle": "माहितीपूर्ण निर्णय घेण्यासाठी विविध पिकांची तुलना करा. आपली परिस्थिती आणि पिके निवडा.",
+    "form": {
+      "region": "प्रदेश",
+      "soilType": "माती प्रकार",
+      "selectRegion": "प्रदेश निवडा",
+      "selectSoilType": "माती प्रकार निवडा",
+      "selectCrops": "तुलनेसाठी पिके निवडा (2-3 पिके)",
+      "selectedInfo": "निवडलेले: {count}/3 पिके",
+      "compareButton": "🔬 पिकांची तुलना करा",
+      "analyzing": "🔄 विश्लेषण करत आहे...",
+      "selectRequirements": "कृपया प्रदेश, माती प्रकार आणि किमान 2 पिके निवडा"
+    },
+    "results": {
+      "bestChoice": "🏆 शिफारसीची निवड",
+      "overallScore": "एकूण स्कोअर: {score}/100",
+      "insights": "📊 मुख्य अंतर्दृष्टी",
+      "performanceAnalysis": "📈 कामगिरी विश्लेषण",
+      "detailedAnalysis": "🔍 तपशीलवार विश्लेषण",
+      "confidence": "{confidence}% विश्वास"
+    },
+    "metrics": {
+      "resourceEfficiency": "संसाधन कार्यक्षमता",
+      "economicViability": "आर्थिक व्यवहार्यता",
+      "sustainability": "टिकाऊपणा",
+      "overallRisk": "एकूण जोखीम",
+      "riskManagement": "जोखीम व्यवस्थापन"
+    },
+    "sections": {
+      "nutrients": "🧪 पोषक घटकांच्या गरजा (किग्रा/हेक्टर)",
+      "waterRequirements": "💧 पाण्याच्या गरजा",
+      "riskAnalysis": "⚠️ जोखीम विश्लेषण",
+      "fertilizer": "🌱 शिफारस केलेले खत"
+    },
+    "nutrients": {
+      "nitrogen": "नायट्रोजन",
+      "phosphorus": "फॉस्फरस",
+      "potassium": "पोटॅशियम",
+      "total": "एकूण"
+    },
+    "water": {
+      "ph": "पीएच",
+      "temperature": "तापमान",
+      "turbidity": "गढूळपणा"
+    },
+    "risks": {
+      "waterStress": "पाण्याचा ताण",
+      "nutrientImbalance": "पोषक घटकांचे असंतुलन",
+      "climateRisk": "हवामान जोखीम"
+    },
+    "performance": {
+      "resourceEfficiency": "संसाधन कार्यक्षमता",
+      "economicViability": "आर्थिक व्यवहार्यता",
+      "sustainability": "टिकाऊपणा",
+      "riskManagement": "जोखीम व्यवस्थापन"
+    }
   }
 }

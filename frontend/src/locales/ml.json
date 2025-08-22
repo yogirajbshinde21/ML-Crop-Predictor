@@ -73,5 +73,63 @@
     "noRecommendations": "വിള ശുപാർശകൾ ലഭിച്ചില്ല",
     "fetchFailed": "ശുപാർശകൾ നേടുന്നതിൽ പരാജയം. വീണ്ടും ശ്രമിക്കുക.",
     "dropdownFailed": "ഡ്രോപ്പ്ഡൗൺ ഡാറ്റ ലോഡ് ചെയ്യുന്നതിൽ പരാജയം"
+  },
+  "comparison": {
+    "title": "🔬 വിള സാഹചര്യ സിമുലേറ്റർ",
+    "subtitle": "അറിവുള്ള തീരുമാനങ്ങൾ എടുക്കാൻ വിവിധ വിളകൾ താരതമ്യം ചെയ്യുക. നിങ്ങളുടെ സാഹചര്യങ്ങളും വിളകളും തിരഞ്ഞെടുക്കുക.",
+    "form": {
+      "region": "പ്രദേശം",
+      "soilType": "മണ്ണിന്റെ തരം",
+      "selectRegion": "പ്രദേശം തിരഞ്ഞെടുക്കുക",
+      "selectSoilType": "മണ്ണിന്റെ തരം തിരഞ്ഞെടുക്കുക",
+      "selectCrops": "താരതമ്യത്തിനായി വിളകൾ തിരഞ്ഞെടുക്കുക (2-3 വിളകൾ)",
+      "selectedInfo": "തിരഞ്ഞെടുത്തത്: {count}/3 വിളകൾ",
+      "compareButton": "🔬 വിളകൾ താരതമ്യം ചെയ്യുക",
+      "analyzing": "🔄 വിശകലനം ചെയ്യുന്നു...",
+      "selectRequirements": "ദയവായി പ്രദേശം, മണ്ണിന്റെ തരം, കുറഞ്ഞത് 2 വിളകൾ എന്നിവ തിരഞ്ഞെടുക്കുക"
+    },
+    "results": {
+      "bestChoice": "🏆 ശുപാർശിത തിരഞ്ഞെടുപ്പ്",
+      "overallScore": "മൊത്തം സ്കോർ: {score}/100",
+      "insights": "📊 പ്രധാന ഉൾക്കാഴ്ചകൾ",
+      "performanceAnalysis": "📈 പ്രകടന വിശകലനം",
+      "detailedAnalysis": "🔍 വിശദമായ വിശകലനം",
+      "confidence": "{confidence}% വിശ്വാസം"
+    },
+    "metrics": {
+      "resourceEfficiency": "വിഭവ കാര്യക്ഷമത",
+      "economicViability": "സാമ്പത്തിക സാധ്യത",
+      "sustainability": "സുസ്ഥിരത",
+      "overallRisk": "മൊത്തം അപകടസാധ്യത",
+      "riskManagement": "അപകടസാധ്യത മാനേജ്മെന്റ്"
+    },
+    "sections": {
+      "nutrients": "🧪 പോഷകാഹാര ആവശ്യങ്ങൾ (കിലോ/ഹെക്ടർ)",
+      "waterRequirements": "💧 ജല ആവശ്യങ്ങൾ",
+      "riskAnalysis": "⚠️ അപകടസാധ്യത വിശകലനം",
+      "fertilizer": "🌱 ശുപാർശിത വളം"
+    },
+    "nutrients": {
+      "nitrogen": "നൈട്രജൻ",
+      "phosphorus": "ഫോസ്ഫറസ്",
+      "potassium": "പൊട്ടാസിയം",
+      "total": "മൊത്തം"
+    },
+    "water": {
+      "ph": "പിഎച്ച്",
+      "temperature": "താപനില",
+      "turbidity": "കലക്കം"
+    },
+    "risks": {
+      "waterStress": "ജല സമ്മർദ്ദം",
+      "nutrientImbalance": "പോഷകാഹാര അസന്തുലിതാവസ്ഥ",
+      "climateRisk": "കാലാവസ്ഥാ അപകടസാധ്യത"
+    },
+    "performance": {
+      "resourceEfficiency": "വിഭവ കാര്യക്ഷമത",
+      "economicViability": "സാമ്പത്തിക സാധ്യത",
+      "sustainability": "സുസ്ഥിരത",
+      "riskManagement": "അപകടസാധ്യത മാനേജ്മെന്റ്"
+    }
   }
 }

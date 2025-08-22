@@ -73,5 +73,63 @@
     "noRecommendations": "ਕੋਈ ਫਸਲ ਸਿਫ਼ਾਰਸ਼ਾਂ ਪ੍ਰਾਪਤ ਨਹੀਂ ਹੋਈਆਂ",
     "fetchFailed": "ਸਿਫ਼ਾਰਸ਼ਾਂ ਪ੍ਰਾਪਤ ਕਰਨ ਵਿੱਚ ਅਸਫਲ। ਕਿਰਪਾ ਕਰਕੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।",
     "dropdownFailed": "ਡ੍ਰਾਪਡਾਉਨ ਡੇਟਾ ਲੋਡ ਕਰਨ ਵਿੱਚ ਅਸਫਲ"
+  },
+  "comparison": {
+    "title": "🔬 ਫਸਲ ਸਥਿਤੀ ਸਿਮੂਲੇਟਰ",
+    "subtitle": "ਜਾਣਕਾਰੀ ਨਾਲ ਫੈਸਲੇ ਲੈਣ ਲਈ ਵੱਖ-ਵੱਖ ਫਸਲਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ। ਆਪਣੀਆਂ ਸਥਿਤੀਆਂ ਅਤੇ ਫਸਲਾਂ ਚੁਣੋ।",
+    "form": {
+      "region": "ਖੇਤਰ",
+      "soilType": "ਮਿੱਟੀ ਦੀ ਕਿਸਮ",
+      "selectRegion": "ਖੇਤਰ ਚੁਣੋ",
+      "selectSoilType": "ਮਿੱਟੀ ਦੀ ਕਿਸਮ ਚੁਣੋ",
+      "selectCrops": "ਤੁਲਨਾ ਲਈ ਫਸਲਾਂ ਚੁਣੋ (2-3 ਫਸਲਾਂ)",
+      "selectedInfo": "ਚੁਣੀਆਂ: {count}/3 ਫਸਲਾਂ",
+      "compareButton": "🔬 ਫਸਲਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ",
+      "analyzing": "🔄 ਵਿਸ਼ਲੇਸ਼ਣ ਕਰ ਰਹੇ ਹਾਂ...",
+      "selectRequirements": "ਕਿਰਪਾ ਕਰਕੇ ਖੇਤਰ, ਮਿੱਟੀ ਦੀ ਕਿਸਮ ਅਤੇ ਘੱਟੋ-ਘੱਟ 2 ਫਸਲਾਂ ਚੁਣੋ"
+    },
+    "results": {
+      "bestChoice": "🏆 ਸਿਫ਼ਾਰਸ਼ੀ ਪਸੰਦ",
+      "overallScore": "ਕੁੱਲ ਸਕੋਰ: {score}/100",
+      "insights": "📊 ਮੁੱਖ ਸਮਝ",
+      "performanceAnalysis": "📈 ਪ੍ਰਦਰਸ਼ਨ ਵਿਸ਼ਲੇਸ਼ਣ",
+      "detailedAnalysis": "🔍 ਵਿਸਤਾਰ ਨਾਲ ਵਿਸ਼ਲੇਸ਼ਣ",
+      "confidence": "{confidence}% ਭਰੋਸਾ"
+    },
+    "metrics": {
+      "resourceEfficiency": "ਸਰੋਤ ਕੁਸ਼ਲਤਾ",
+      "economicViability": "ਆਰਥਿਕ ਵਿਹਾਰਕਤਾ",
+      "sustainability": "ਸਥਿਰਤਾ",
+      "overallRisk": "ਕੁੱਲ ਜੋਖਮ",
+      "riskManagement": "ਜੋਖਮ ਪ੍ਰਬੰਧਨ"
+    },
+    "sections": {
+      "nutrients": "🧪 ਪੋਸ਼ਕ ਤੱਤਾਂ ਦੀਆਂ ਲੋੜਾਂ (ਕਿਗ੍ਰਾ/ਹੈਕਟੇਅਰ)",
+      "waterRequirements": "💧 ਪਾਣੀ ਦੀਆਂ ਲੋੜਾਂ",
+      "riskAnalysis": "⚠️ ਜੋਖਮ ਵਿਸ਼ਲੇਸ਼ਣ",
+      "fertilizer": "🌱 ਸਿਫ਼ਾਰਸ਼ੀ ਖਾਦ"
+    },
+    "nutrients": {
+      "nitrogen": "ਨਾਈਟ੍ਰੋਜਨ",
+      "phosphorus": "ਫਾਸਫੋਰਸ",
+      "potassium": "ਪੋਟਾਸ਼ੀਅਮ",
+      "total": "ਕੁੱਲ"
+    },
+    "water": {
+      "ph": "ਪੀ.ਐੱਚ.",
+      "temperature": "ਤਾਪਮਾਨ",
+      "turbidity": "ਗੰਦਗੀ"
+    },
+    "risks": {
+      "waterStress": "ਪਾਣੀ ਦਾ ਦਬਾਅ",
+      "nutrientImbalance": "ਪੋਸ਼ਕ ਤੱਤਾਂ ਦਾ ਅਸੰਤੁਲਨ",
+      "climateRisk": "ਮੌਸਮੀ ਜੋਖਮ"
+    },
+    "performance": {
+      "resourceEfficiency": "ਸਰੋਤ ਕੁਸ਼ਲਤਾ",
+      "economicViability": "ਆਰਥਿਕ ਵਿਹਾਰਕਤਾ",
+      "sustainability": "ਸਥਿਰਤਾ",
+      "riskManagement": "ਜੋਖਮ ਪ੍ਰਬੰਧਨ"
+    }
   }
 }

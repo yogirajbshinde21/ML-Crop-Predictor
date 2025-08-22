@@ -73,5 +73,63 @@
     "noRecommendations": "कोई फसल सिफारिश प्राप्त नहीं हुई",
     "fetchFailed": "सिफारिशें प्राप्त करने में विफल। कृपया पुनः प्रयास करें।",
     "dropdownFailed": "ड्रॉपडाउन डेटा लोड करने में विफल"
+  },
+  "comparison": {
+    "title": "🔬 फसल स्थिति सिमुलेटर",
+    "subtitle": "जानकारी के साथ निर्णय लेण खातर अलग-अलग फसलां री तुलना करो। आपणी स्थिति अर फसलां चुणो।",
+    "form": {
+      "region": "इलाको",
+      "soilType": "माटी रो किसम",
+      "selectRegion": "इलाको चुणो",
+      "selectSoilType": "माटी रो किसम चुणो",
+      "selectCrops": "तुलना खातर फसलां चुणो (2-3 फसलां)",
+      "selectedInfo": "चुणी गयी: {count}/3 फसलां",
+      "compareButton": "🔬 फसलां री तुलना करो",
+      "analyzing": "🔄 विश्लेषण करता हां...",
+      "selectRequirements": "कृपया इलाको, माटी रो किसम अर कम सूं कम 2 फसलां चुणो"
+    },
+    "results": {
+      "bestChoice": "🏆 सिफारिशी पसंद",
+      "overallScore": "कुल स्कोर: {score}/100",
+      "insights": "📊 मुख्य समझ",
+      "performanceAnalysis": "📈 प्रदर्शन विश्लेषण",
+      "detailedAnalysis": "🔍 विस्तार सूं विश्लेषण",
+      "confidence": "{confidence}% भरोसो"
+    },
+    "metrics": {
+      "resourceEfficiency": "संसाधन कुशलता",
+      "economicViability": "आर्थिक व्यवहार्यता",
+      "sustainability": "स्थिरता",
+      "overallRisk": "कुल जोखिम",
+      "riskManagement": "जोखिम प्रबंधन"
+    },
+    "sections": {
+      "nutrients": "🧪 पोषक तत्वां री जरूरतां (किग्रा/हेक्टेयर)",
+      "waterRequirements": "💧 पाणी री जरूरतां",
+      "riskAnalysis": "⚠️ जोखिम विश्लेषण",
+      "fertilizer": "🌱 सिफारिशी खाद"
+    },
+    "nutrients": {
+      "nitrogen": "नाइट्रोजन",
+      "phosphorus": "फास्फोरस",
+      "potassium": "पोटाशियम",
+      "total": "कुल"
+    },
+    "water": {
+      "ph": "पी.एच.",
+      "temperature": "तापमान",
+      "turbidity": "गंदगी"
+    },
+    "risks": {
+      "waterStress": "पाणी रो दबाव",
+      "nutrientImbalance": "पोषक तत्वां रो असंतुलन",
+      "climateRisk": "मौसमी जोखिम"
+    },
+    "performance": {
+      "resourceEfficiency": "संसाधन कुशलता",
+      "economicViability": "आर्थिक व्यवहार्यता",
+      "sustainability": "स्थिरता",
+      "riskManagement": "जोखिम प्रबंधन"
+    }
   }
 }

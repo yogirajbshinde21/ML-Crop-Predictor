@@ -31,6 +31,7 @@
 
 ### 🌱 **Core Functionalities**
 - **Smart Crop Recommendations**: Get top 3 crop suggestions with confidence scores
+- **🔬 Scenario Simulator (NEW)**: Advanced what-if analysis comparing 2-3 crops side-by-side
 - **Nutrient Analysis**: Precise NPK (Nitrogen, Phosphorus, Potassium) + micronutrient requirements
 - **Water Quality Assessment**: pH, turbidity, and temperature recommendations
 - **Fertilizer Suggestions**: Context-aware fertilizer recommendations
@@ -38,12 +39,18 @@
 
 ### 🔬 **AI/ML Capabilities**
 - **Multi-Model Ensemble**: Random Forest + Neural Networks
+- **Advanced Risk Assessment**: Water stress, nutrient imbalance, and climate suitability analysis
+- **Resource Efficiency Scoring**: ML-powered sustainability and economic viability metrics
+- **Comparative Decision Analytics**: Side-by-side crop analysis with radar charts
 - **Feature Engineering**: Climate zones, soil fertility scoring
 - **Real-time Predictions**: Sub-second response times
 - **Confidence Scoring**: Reliability indicators for all predictions
 
 ### 🎨 **User Experience**
-- **Modern React Interface**: Responsive, intuitive design
+- **Modern React Interface**: Responsive, intuitive design with tabbed navigation
+- **Multilingual Support**: Full translation support for Hindi, Bengali, and 10+ Indian languages
+- **Scenario Simulator**: Interactive crop comparison with visual analytics
+- **Radar Chart Visualizations**: Performance metrics displayed graphically
 - **Real-time Updates**: Live prediction updates
 - **Error Handling**: Comprehensive error messages and recovery
 - **Cross-platform**: Works on desktop, tablet, and mobile
@@ -260,7 +267,74 @@ npm run dev
    - Click "Get Crop Recommendations"
    - Should display crop recommendations with nutrient data
 
+4. **Scenario Simulator Test**:
+   - Click on "🔬 Scenario Simulator" tab
+   - Select Region: "Punjab", Soil Type: "Alluvial"
+   - Select 2-3 crops (e.g., Wheat, Cotton, Rice)
+   - Click "🔬 Compare Crops"
+   - Should display comprehensive comparison with radar charts and insights
+
 ---
+
+---
+
+## 🔬 **Scenario Simulator - What-If Analysis**
+
+### **Overview**
+The Scenario Simulator is an innovative decision-making tool that transforms your farming app from a simple recommender into an intelligent agricultural advisor. Instead of just suggesting what to grow, it helps farmers answer critical questions like:
+
+- *"What if I grow Soybean instead of Cotton this season?"*
+- *"Which crop gives me the best ROI with minimal risk?"*
+- *"How do water requirements compare between different crops?"*
+
+### **Key Features**
+
+#### **🎯 Multi-Dimensional Analysis**
+- **Resource Efficiency**: How well each crop utilizes inputs
+- **Economic Viability**: Expected returns vs. investment costs
+- **Risk Assessment**: Climate, water stress, and nutrient risks
+- **Sustainability Index**: Environmental impact scoring
+
+#### **📊 Advanced Visualizations**
+- **Radar Charts**: Performance metrics at a glance
+- **Side-by-Side Cards**: Detailed metric comparisons
+- **Color-Coded Risk Indicators**: Traffic light system for quick assessment
+- **Interactive Crop Selection**: Chip-based multi-select interface
+
+#### **🧠 ML-Powered Insights**
+- Uses your existing trained models for accurate predictions
+- Real-time risk calculations based on agricultural science
+- Economic scoring considers regional market factors
+- Sustainability metrics account for soil health and environmental impact
+
+### **How It Works**
+
+1. **Select Conditions**: Choose your region and soil type
+2. **Pick Crops**: Select 2-3 crops you're considering
+3. **Get Analysis**: ML models analyze each crop across multiple dimensions
+4. **Compare Results**: View side-by-side comparison with visual analytics
+5. **Make Decision**: Get AI-powered recommendation with reasoning
+
+### **Example Scenario**
+
+**Farmer Question**: *"Should I grow Wheat or Cotton in Punjab with Alluvial soil?"*
+
+**Simulator Response**:
+```
+🏆 Recommended: Wheat (Score: 83.2/100)
+
+Key Insights:
+• Wheat: 16.8% overall risk vs Cotton: 24.5% risk
+• Cotton: Higher economic potential but requires more resources
+• Wheat: Better suited for current climate conditions
+• Resource efficiency: Wheat 85.2 vs Cotton 72.1
+
+Decision Factors:
+✅ Lower risk profile
+✅ Better resource efficiency
+✅ More sustainable option
+⚠️ Cotton offers higher profit margins
+```
 
 ## 🌐 **API Documentation**
 
@@ -280,11 +354,12 @@ GET /
 ```json
 {
   "message": "Farmer Recommender API",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "endpoints": {
     "dropdown_data": "/dropdown-data",
     "crop_recommendation": "/recommend-crop",
-    "predictions": "/predict"
+    "predictions": "/predict",
+    "crop_comparison": "/compare-crops"
   }
 }
 ```
@@ -365,6 +440,63 @@ Content-Type: application/json
 }
 ```
 
+#### **5. Crop Comparison & Scenario Analysis (NEW)**
+```http
+POST /compare-crops
+Content-Type: application/json
+
+{
+  "Region": "Punjab",
+  "Soil Type": "Alluvial",
+  "crops": ["Wheat", "Cotton", "Rice"]
+}
+```
+**Response:**
+```json
+{
+  "region": "Punjab",
+  "soil_type": "Alluvial",
+  "comparison_results": [
+    {
+      "crop_name": "Wheat",
+      "nutrients": {
+        "N (kg/ha)": 156.42,
+        "P₂O₅ (kg/ha)": 60.16,
+        "K₂O (kg/ha)": 45.23
+      },
+      "water_quality": {
+        "pH": 6.61,
+        "Turbidity (NTU)": 10.15,
+        "Water Temperature (°C)": 24.56
+      },
+      "total_nutrient_requirement": 261.81,
+      "risk_assessment": {
+        "water_stress": 15.0,
+        "nutrient_imbalance": 25.3,
+        "climate_suitability": 10.0,
+        "overall_risk": 16.8
+      },
+      "resource_efficiency_score": 85.2,
+      "economic_viability_score": 78.5,
+      "sustainability_index": 82.1,
+      "recommendation_confidence": 89.3,
+      "fertilizer": "Urea, DAP"
+    }
+  ],
+  "comparative_insights": [
+    "🏆 Most Resource Efficient: Wheat (Score: 85.2)",
+    "💰 Best Economic Returns: Cotton (Score: 82.1)",
+    "🛡️ Lowest Risk: Wheat (Risk: 16.8%)",
+    "🌱 Most Sustainable: Rice (Score: 79.4)"
+  ],
+  "best_choice_analysis": {
+    "recommended_crop": "Wheat",
+    "overall_score": 83.2,
+    "reasoning": "Based on comprehensive analysis considering efficiency, economics, sustainability, and risk factors."
+  }
+}
+```
+
 ---
 
 ## 🤖 **Machine Learning Models**
@@ -442,6 +574,14 @@ Classification Models:
 - **Clean Layout**: Card-based design with proper spacing
 - **Loading States**: Visual feedback during API calls
 - **Error Handling**: User-friendly error messages
+
+#### **5. Scenario Simulator (NEW)**
+- **Crop Selection Interface**: Multi-select chips for choosing 2-3 crops
+- **Radar Chart Visualizations**: Performance metrics in interactive charts
+- **Side-by-Side Comparison Cards**: Detailed analysis with color-coded metrics
+- **Risk Assessment Dashboard**: Visual risk breakdown with traffic light colors
+- **Best Choice Recommendation**: AI-powered optimal crop selection
+- **Comparative Insights**: Key takeaways and decision-making insights
 
 ### **Styling Architecture**
 
@@ -796,6 +936,7 @@ copies or substantial portions of the Software.
 
 | Version | Date | Changes |
 |---------|------|---------|
+| v3.0.0 | 2025-08-22 | **Major Update**: Added Scenario Simulator with ML-powered crop comparison, risk assessment, resource efficiency analysis, and decision-making insights |
 | v2.0.0 | 2025-08-10 | Separated backend/frontend, production-ready deployment |
 | v1.5.0 | 2025-08-09 | Added water quality predictions, enhanced UI |
 | v1.0.0 | 2025-08-08 | Initial release with crop recommendations |
